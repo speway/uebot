@@ -55,7 +55,7 @@
       "hash": "1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991",
       "message_id": 36590
     },
-    "last_success": "2026-12-07T00:41:02.208199+05:00",
+    "last_success": "2026-12-07T00:42:32.299809+05:00",
     "outbox:week:2026-09-07": [],
     "outbox:week:2026-09-14": [],
     "outbox:week:2026-09-21": [],
@@ -384,7 +384,9 @@
     "sent:weekly:publication:2026-12-07:1:0": {
       "status": "pending"
     },
-    "sent:weekly:publication:2026-12-07:2:0": null,
+    "sent:weekly:publication:2026-12-07:2:0": {
+      "status": "pending"
+    },
     "sent:weekly:publication:2026-12-14:0:0": null,
     "source_error": null,
     "week:2026-09-07": {
