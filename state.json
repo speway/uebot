@@ -3536,6 +3536,13 @@
       "source_title": "7 - 12 декабря (07. 12. - 12. 12. 2026)",
       "week": "2026-12-07"
     },
+    "week:2026-12-14": {
+      "class_name": "П2-23",
+      "lessons": [],
+      "revision": 0,
+      "source_title": "14.12–19.12.2026 · не опубликовано",
+      "week": "2026-12-14"
+    },
     "week_mask_state_version": 2
   },
   "schema": 1
