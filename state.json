@@ -386,7 +386,11 @@
     },
     "sent:weekly:publication:2026-12-07:2:0": null,
     "sent:weekly:publication:2026-12-14:0:0": null,
-    "source_error": null,
+    "source_error": {
+      "at": "2026-12-07T15:35:18.830686+05:00",
+      "detail": "Schedule relay HTTP 502; direct: EduPage connection: TimeoutError: timed out",
+      "type": "SourceError"
+    },
     "week:2026-09-07": {
       "class_name": "Психология 4 курс П2-23",
       "lessons": [
