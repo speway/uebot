@@ -387,7 +387,7 @@
     "sent:weekly:publication:2026-12-07:2:0": null,
     "sent:weekly:publication:2026-12-14:0:0": null,
     "source_error": {
-      "at": "2026-12-08T04:57:20.595432+05:00",
+      "at": "2026-12-08T05:27:20.656521+05:00",
       "detail": "Schedule relay HTTP 502; direct: EduPage connection: TimeoutError: timed out",
       "type": "SourceError"
     },
