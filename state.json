@@ -58,7 +58,7 @@
       "hash": "1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991",
       "message_id": 36590
     },
-    "last_success": "2026-12-14T00:10:33.738870+05:00",
+    "last_success": "2026-12-14T00:12:03.593845+05:00",
     "outbox:week:2026-09-07": [],
     "outbox:week:2026-09-14": [],
     "outbox:week:2026-09-21": [],
@@ -402,7 +402,9 @@
     "sent:weekly:publication:2026-12-14:1:0": {
       "status": "pending"
     },
-    "sent:weekly:publication:2026-12-21:0:0": null,
+    "sent:weekly:publication:2026-12-21:0:0": {
+      "status": "pending"
+    },
     "source_error": null,
     "week:2026-09-07": {
       "class_name": "Психология 4 курс П2-23",
