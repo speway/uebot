@@ -259,9 +259,7 @@
     "sent:change:week:2026-12-07:2:68a8ff88341e7c34b8a207c0e63b8e1cc4723e630437a3854ff41b0a933545b5:0": {
       "status": "pending"
     },
-    "sent:change:week:2026-12-14:1:f7ea68d7e6f16c0a589a6f99da4b5abee80285161c3d73635173635248234a60:0": {
-      "status": "pending"
-    },
+    "sent:change:week:2026-12-14:1:f7ea68d7e6f16c0a589a6f99da4b5abee80285161c3d73635173635248234a60:0": null,
     "sent:refresh-button:v1": {
       "message_id": 34567,
       "status": "sent"
