@@ -58,7 +58,7 @@
       "hash": "1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991",
       "message_id": 36590
     },
-    "last_success": "2026-12-14T00:03:04.643856+05:00",
+    "last_success": "2026-12-14T00:04:33.841181+05:00",
     "outbox:week:2026-09-07": [],
     "outbox:week:2026-09-14": [],
     "outbox:week:2026-09-21": [],
@@ -259,7 +259,9 @@
     "sent:change:week:2026-12-07:2:68a8ff88341e7c34b8a207c0e63b8e1cc4723e630437a3854ff41b0a933545b5:0": {
       "status": "pending"
     },
-    "sent:change:week:2026-12-14:1:f7ea68d7e6f16c0a589a6f99da4b5abee80285161c3d73635173635248234a60:0": null,
+    "sent:change:week:2026-12-14:1:f7ea68d7e6f16c0a589a6f99da4b5abee80285161c3d73635173635248234a60:0": {
+      "status": "pending"
+    },
     "sent:refresh-button:v1": {
       "message_id": 34567,
       "status": "sent"
