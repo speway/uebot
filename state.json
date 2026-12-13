@@ -57,7 +57,7 @@
       "hash": "1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991",
       "message_id": 36590
     },
-    "last_success": "2026-12-13T23:15:04.938590+05:00",
+    "last_success": "2026-12-13T23:16:35.197952+05:00",
     "outbox:week:2026-09-07": [],
     "outbox:week:2026-09-14": [],
     "outbox:week:2026-09-21": [],
@@ -205,6 +205,12 @@
     "publication:2026-12-07": [
       {
         "hash": "6f7b49283223d661a6c42d553220191a5dd36d7514677261e83b73b3f94e7237",
+        "message_id": null
+      }
+    ],
+    "publication:2026-12-14": [
+      {
+        "hash": "3d9e2a8d39348de507da57d264e49b621a9c7e1b945cc2da289aa68961db5b84",
         "message_id": null
       }
     ],
