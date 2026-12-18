@@ -345,6 +345,9 @@
     "sent:tomorrow:2026-11-14": null,
     "sent:tomorrow:2026-12-07": null,
     "sent:tomorrow:2026-12-18": null,
+    "sent:tomorrow:2026-12-19": {
+      "status": "pending"
+    },
     "sent:weekly:publication:2026-09-07:0:0": {
       "message_id": 34356,
       "status": "sent"
