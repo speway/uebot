@@ -431,9 +431,7 @@
     "sent:weekly:publication:2026-12-14:1:0": {
       "status": "pending"
     },
-    "sent:weekly:publication:2026-12-14:2:0": {
-      "status": "pending"
-    },
+    "sent:weekly:publication:2026-12-14:2:0": null,
     "sent:weekly:publication:2026-12-21:0:0": {
       "status": "pending"
     },
