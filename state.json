@@ -271,9 +271,7 @@
     "sent:change:week:2026-12-14:1:f7ea68d7e6f16c0a589a6f99da4b5abee80285161c3d73635173635248234a60:0": {
       "status": "pending"
     },
-    "sent:change:week:2026-12-14:2:68bb0c6087ca09977c7a2352c3b28db7e78ed839f46757d5379bd3feb379af02:0": {
-      "status": "pending"
-    },
+    "sent:change:week:2026-12-14:2:68bb0c6087ca09977c7a2352c3b28db7e78ed839f46757d5379bd3feb379af02:0": null,
     "sent:change:week:2026-12-21:1:4100dd27617908e6ddcf5d72bea82962cb6d13a09fa66862693e7906f95a532a:0": {
       "status": "pending"
     },
