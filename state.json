@@ -42,7 +42,7 @@
     "image-send:2026-12-14:2:2b90925137f200d1dc142413ffa3fb616bea3cca850a8ee85c0c2a7031a10b6d": true,
     "image-send:2026-12-21:0:d29a003ddaf40ab76498ee89636120a976c3465bcfbf6304aabd100e41599be3": true,
     "image-send:2026-12-21:4:96a161f50713dadcf0c4654a55663d0b9a638f2c2cbba77ceaecf518ee9d49e2": true,
-    "image-send:2026-12-28:0:1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991": null,
+    "image-send:2026-12-28:0:1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991": true,
     "image:2026-09-07": {
       "file_id": "AgACAgIAAyEGAATg8LgvAAKGNWqmreRp0TKdBQHNhaP0NJvV-z-YAAIdKmsbVpo5Se7PKz1g06ntAQADAgADdwADPQQ",
       "hash": "3640a5829749180bb3f7b273c37592227b61504bbc170e63a8071c0fc1637e3f",
@@ -63,7 +63,7 @@
       "hash": "1106983310a3ef51ed7e48c948112aa571fc6aa9dcf27a4ff48dc16fe8de8991",
       "message_id": 36590
     },
-    "last_success": "2026-12-24T05:04:03.441315+05:00",
+    "last_success": "2026-12-24T05:05:33.394578+05:00",
     "outbox:week:2026-09-07": [],
     "outbox:week:2026-09-14": [],
     "outbox:week:2026-09-21": [],
