@@ -466,8 +466,8 @@
       "status": "pending"
     },
     "source_error": {
-      "at": "2026-12-30T18:05:33.736268+05:00",
-      "detail": "Schedule relay HTTP 502; direct: EduPage connection: TimeoutError: timed out",
+      "at": "2026-12-30T22:07:56.978693+05:00",
+      "detail": "Schedule relay HTTP 502; direct: Для ближайших недель пока нет подтверждённых публикаций",
       "type": "SourceError"
     },
     "week:2026-09-07": {
