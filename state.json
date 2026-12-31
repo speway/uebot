@@ -466,7 +466,7 @@
       "status": "pending"
     },
     "source_error": {
-      "at": "2026-12-31T08:23:00.490661+05:00",
+      "at": "2026-12-31T08:53:00.518263+05:00",
       "detail": "Schedule relay HTTP 502; direct: Для ближайших недель пока нет подтверждённых публикаций",
       "type": "SourceError"
     },
