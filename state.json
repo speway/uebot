@@ -466,7 +466,7 @@
       "status": "pending"
     },
     "source_error": {
-      "at": "2027-01-01T06:12:03.830928+05:00",
+      "at": "2027-01-01T06:43:33.876476+05:00",
       "detail": "Schedule relay HTTP 502; direct: EduPage connection: TimeoutError: timed out",
       "type": "SourceError"
     },
